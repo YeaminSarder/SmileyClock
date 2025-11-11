@@ -1,6 +1,7 @@
 package yeamin.sarder.smileyclock;
 
 import static de.robv.android.xposed.XposedHelpers.findAndHookMethod;
+import static yeamin.sarder.smileyclock.Prefs.*;
 
 import android.graphics.Color;
 import android.widget.TextView;
@@ -20,8 +21,7 @@ public class MyClass implements IXposedHookLoadPackage{
                 TextView tv = (TextView) param.thisObject;
                 String text = tv.getText().toString();
                 tv.setText(text + " :)");
-                tv.setTextColor(Color.BLUE);
-
+                tv.setTextColor(colorPalette.get("yellow"));
             }
         });
         XposedBridge.log("Loaded app: " + lpparam.packageName);
