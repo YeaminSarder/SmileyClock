@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'yeamin.sarder.redclock'
+    namespace 'yeamin.sarder.smileyclock'
     compileSdk 35
 
     defaultConfig {
-        applicationId "yeamin.sarder.redclock"
+        applicationId "yeamin.sarder.smileyclock"
         minSdk 24
         targetSdk 35
         versionCode 1

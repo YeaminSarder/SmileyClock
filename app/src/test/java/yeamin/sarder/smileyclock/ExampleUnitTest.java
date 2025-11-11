@@ -1,4 +1,4 @@
-package yeamin.sarder.redclock;
+package yeamin.sarder.smileyclock;
 
 import org.junit.Test;
 

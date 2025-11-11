@@ -1,4 +1,4 @@
-package yeamin.sarder.redclock;
+package yeamin.sarder.smileyclock;
 
 import android.content.Context;
 

@@ -1,4 +1,4 @@
-package yeamin.sarder.redclock;
+package yeamin.sarder.smileyclock;
 
 import static de.robv.android.xposed.XposedHelpers.findAndHookMethod;
 
@@ -20,7 +20,7 @@ public class MyClass implements IXposedHookLoadPackage{
                 TextView tv = (TextView) param.thisObject;
                 String text = tv.getText().toString();
                 tv.setText(text + " :)");
-                tv.setTextColor(Color.RED);
+                tv.setTextColor(Color.BLUE);
 
             }
         });

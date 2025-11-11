@@ -17,7 +17,7 @@
             android:value="true" />
         <meta-data
             android:name="xposeddescription"
-            android:value="Makes the status bar clock red and adds a smileyy" />
+            android:value="Show time using smileys" />
         <meta-data
             android:name="xposedminversion"
             android:value="82" />

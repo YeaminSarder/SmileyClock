@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RedClock"
+rootProject.name = "SmileyClock"
 include ':app'
