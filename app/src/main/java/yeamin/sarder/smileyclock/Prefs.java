@@ -4,6 +4,7 @@ import java.util.Map;
 import static java.util.Map.entry;
 
 public class Prefs {
+
     static Map<String, Integer> colorPalette = Map.ofEntries(
                 entry("white", 0xfffdfdfd),
                 entry("black", 0xff1d1d1d),
@@ -28,4 +29,15 @@ public class Prefs {
                 entry("redOrange", 0xffd32b1e), entry("lightRed", 0xffd32b1e), entry("crimson", 0xffd32b1e),
                 entry("oliveGreen", 0xff2b3514), entry("darkGreen", 0xff2b3514), entry("olive", 0xff2b3514)
             );
+    static Integer[] color = {
+            colorPalette.get("grey"),
+            colorPalette.get("white"),
+            colorPalette.get("yellow"),
+            colorPalette.get("purple"),
+            colorPalette.get("orange"),
+            colorPalette.get("lightBlue"),
+            colorPalette.get("red"),
+            colorPalette.get("buff"),
+
+    };
 }
