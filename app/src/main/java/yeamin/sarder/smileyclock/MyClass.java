@@ -26,7 +26,7 @@ public class MyClass implements IXposedHookLoadPackage{
                 int hour = c.get(Calendar.HOUR_OF_DAY);
                 int minutes = c.get(Calendar.MINUTE);
                 int offset = (hour * 60 + minutes) % (1440/color.length);
-                String text = String.valueOf(offset);
+                String text = Smiley.from180(offset);
                 tv.setText(text);
                 tv.setTextColor(color[hour * color.length / 24]);
             }
